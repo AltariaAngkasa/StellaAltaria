@@ -7,7 +7,7 @@ export default function Contact() {
       name: 'WhatsApp',
       icon: <MessageCircle className="w-6 h-6 text-green-400" />,
       desc: 'Hubungi langsung melalui WhatsApp untuk konsultasi cepat.',
-      link: 'https://wa.me/6285888691338'
+      link: 'https://wa.me/62895400701554'
     },
     {
       name: 'Email',
