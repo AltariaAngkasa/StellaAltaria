@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stellaria: #191c24;
+}
+
+@layer base {
+  body {
+    @apply bg-stellaria text-white;
+  }
+}
